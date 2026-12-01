@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ing. Jannier Viloria · Vicepresidente de Gas · PDVSA</title>
+<meta name="description" content="Contacto del Ing. Jannier Viloria, Vicepresidente de Gas de PDVSA.">
+<meta property="og:title" content="Ing. Jannier Viloria">
+<meta property="og:description" content="Vicepresidente de Gas · PDVSA">
+<meta name="theme-color" content="#C8102E">
+<style>
+  :root{
+    --rojo:#C8102E; --rojo-osc:#9E0B23; --tinta:#1F2328; --gris:#5B6168;
+    --linea:#E6E8EB; --fondo:#F4F5F7; --blanco:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:var(--fondo); color:var(--tinta); min-height:100vh;
+    display:flex; justify-content:center; padding:0;
+    -webkit-font-smoothing:antialiased;
+  }
+  .tarjeta{width:100%; max-width:440px; background:var(--blanco); min-height:100vh;
+    box-shadow:0 10px 40px rgba(0,0,0,.08)}
+  @media (min-width:480px){
+    body{padding:40px 16px}
+    .tarjeta{min-height:auto; border-radius:20px; overflow:hidden}
+  }
+  .cabecera{
+    position:relative; height:150px;
+    background:linear-gradient(135deg,var(--rojo) 0%,var(--rojo-osc) 100%);
+    display:flex; align-items:flex-start; justify-content:center; padding-top:22px;
+  }
+  .cabecera::after{ /* franja inferior blanca en diagonal */
+    content:""; position:absolute; left:0; right:0; bottom:-1px; height:46px;
+    background:var(--blanco); clip-path:polygon(0 100%,100% 0,100% 100%);
+  }
+  .marca{display:flex; align-items:center; gap:10px; color:#fff}
+  .marca img{height:36px; width:auto; display:block}
+  .marca .texto{font-weight:800; font-size:22px; letter-spacing:.14em}
+  .marca .sep{width:1px; height:20px; background:rgba(255,255,255,.55)}
+  .marca .div{font-size:13px; letter-spacing:.2em; text-transform:uppercase; opacity:.92}
+
+  .avatar{
+    position:relative; z-index:2; width:112px; height:112px; margin:-62px auto 0;
+    border-radius:50%; background:var(--blanco); padding:5px;
+    box-shadow:0 6px 20px rgba(0,0,0,.12);
+  }
+  .avatar span{
+    width:100%; height:100%; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    background:var(--fondo); color:var(--rojo); font-weight:700; font-size:38px; letter-spacing:.02em;
+    border:2px solid var(--rojo);
+  }
+  .identidad{text-align:center; padding:16px 24px 6px}
+  .identidad h1{font-size:24px; font-weight:700; line-height:1.2}
+  .identidad .cargo{margin-top:6px; color:var(--rojo); font-weight:600; font-size:16px}
+  .identidad .org{margin-top:2px; color:var(--gris); font-size:14px}
+
+  .guardar{
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    margin:22px 24px 8px; padding:16px; border-radius:14px;
+    background:var(--rojo); color:#fff; text-decoration:none; font-weight:700; font-size:16px;
+    box-shadow:0 6px 16px rgba(200,16,46,.28); transition:transform .15s, background .15s;
+  }
+  .guardar:hover{background:var(--rojo-osc)} .guardar:active{transform:scale(.98)}
+  .guardar svg{width:20px;height:20px}
+
+  .acciones{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; padding:14px 24px 6px}
+  .acc{display:flex; flex-direction:column; align-items:center; gap:7px; text-decoration:none; color:var(--tinta); font-size:12px; font-weight:500}
+  .acc i{width:54px; height:54px; border-radius:16px; display:flex; align-items:center; justify-content:center;
+    background:#FCEBEE; color:var(--rojo); transition:background .15s, color .15s}
+  .acc:hover i{background:var(--rojo); color:#fff}
+  .acc svg{width:24px;height:24px}
+
+  .datos{margin:18px 24px 0; border-top:1px solid var(--linea)}
+  .fila{display:flex; align-items:center; gap:14px; padding:15px 2px; border-bottom:1px solid var(--linea);
+    text-decoration:none; color:var(--tinta)}
+  .fila svg{width:20px; height:20px; flex:none; color:var(--rojo)}
+  .fila small{display:block; font-size:12px; color:var(--gris); margin-bottom:2px}
+  .fila b{font-weight:500; font-size:15px; word-break:break-all}
+  .fila .flecha{margin-left:auto; color:#B5BAC0; width:16px; height:16px}
+
+  footer{text-align:center; padding:26px 24px 8px; color:var(--gris); font-size:12px; letter-spacing:.04em}
+  footer .barra{width:36px; height:3px; background:var(--rojo); margin:0 auto 10px; border-radius:2px}
+</style>
+</head>
+<body>
+<main class="tarjeta">
+  <header class="cabecera">
+    <div class="marca">
+      <!-- Logo oficial: colocar el archivo "logo-pdvsa.png" (versión blanca) en esta misma carpeta.
+           Si no existe, se muestra el nombre en texto. -->
+      <img src="logo-pdvsa.png" alt="PDVSA" onerror="this.remove();document.getElementById('marcaTexto').hidden=false">
+      <span id="marcaTexto" class="texto" hidden>PDVSA</span>
+      <span class="sep"></span>
+      <span class="div">Gas</span>
+    </div>
+  </header>
+
+  <div class="avatar"><span>JV</span></div>
+
+  <section class="identidad">
+    <h1>Ing. Jannier Viloria</h1>
+    <p class="cargo">Vicepresidente de Gas</p>
+    <p class="org">Petróleos de Venezuela, S.A.</p>
+  </section>
+
+  <a class="guardar" href="contacto.vcf" download="Jannier_Viloria.vcf">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+    Guardar contacto
+  </a>
+
+  <nav class="acciones">
+    <a class="acc" href="tel:+584124436309"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></i>Llamar</a>
+    <a class="acc" href="https://wa.me/584124436309" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.2 4.24-9.45 9.45-9.45a9.4 9.4 0 0 1 6.68 2.77 9.38 9.38 0 0 1 2.76 6.69c0 5.21-4.24 9.44-9.45 9.44zm8.04-17.49A11.3 11.3 0 0 0 12.04.67C5.77.67.67 5.77.67 12.03c0 2 .52 3.96 1.52 5.68L.57 23.33l5.75-1.5a11.33 11.33 0 0 0 5.71 1.46h.01c6.26 0 11.36-5.1 11.36-11.37 0-3.03-1.18-5.89-3.32-8.03z"/></svg></i>WhatsApp</a>
+    <a class="acc" href="mailto:viloriajr@pdvsa.com.ve"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></i>Correo</a>
+    <a class="acc" href="https://www.instagram.com/pdvsa_gas" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></i>Instagram</a>
+  </nav>
+
+  <section class="datos">
+    <a class="fila" href="tel:+584124436309">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <div><small>Teléfono / WhatsApp</small><b>+58 412-443 6309</b></div>
+      <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+    </a>
+    <a class="fila" href="mailto:viloriajr@pdvsa.com.ve">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+      <div><small>Correo</small><b>viloriajr@pdvsa.com.ve</b></div>
+      <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+    </a>
+    <a class="fila" href="https://www.instagram.com/pdvsa_gas" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      <div><small>Instagram</small><b>@pdvsa_gas</b></div>
+      <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+    </a>
+  </section>
+
+  <footer><div class="barra"></div>PDVSA · Vicepresidencia de Gas</footer>
+</main>
+</body>
+</html>
